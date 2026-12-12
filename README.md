@@ -46,6 +46,7 @@ Tools to gather and analyze information related to email addresses:
 - **[Clearbit](https://clearbit.com)** – Enrich email addresses with additional data.
 - **[Snov.io](https://snov.io)** – Find and verify email addresses.
 - **[MailTester](https://mailtester.com)** – Check if an email address is valid.
+- **[UserSearch.com](https://usersearch.com/)** – Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
 
 ---
 
