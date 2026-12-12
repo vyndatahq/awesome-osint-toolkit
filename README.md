@@ -45,6 +45,7 @@ Tools to gather and analyze information related to email addresses:
 - **[Pipl](https://pipl.com)** – Search for people using their email addresses.
 - **[Clearbit](https://clearbit.com)** – Enrich email addresses with additional data.
 - **[Snov.io](https://snov.io)** – Find and verify email addresses.
+- **[FairValid](https://fairvalid.com)** – Validate supplied email addresses and bulk lists; account required, with limited monthly free credits and paid usage.
 - **[MailTester](https://mailtester.com)** – Check if an email address is valid.
 
 ---
